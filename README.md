@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=190&section=header&text=Vijayaraj%20A%20N&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Building%20Scalable%20Web%20Applications&descSize=16&descAlignY=60&animation=fadeIn" width="100%"/>
@@ -209,4 +208,3 @@ I'm always interested in connecting with developers, learning from experienced e
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=110&section=footer" width="100%"/>
 
 </div>
-```
